@@ -1,0 +1,23 @@
+sequenceDiagram
+    actor U as User
+    participant W as Web UI
+    participant B as Backend
+    participant S as Summary Service
+    U->>W: Enter text and request summary
+    W->>B: Send text
+    B->>B: Validate input
+    alt Invalid text
+        B-->>W: Validation error
+        W-->>U: Show error
+    else Valid text
+        B->>S: Request summary
+        alt Service succeeds
+            S-->>B: Summary
+            B-->>W: Summary
+            W-->>U: Display summary
+        else Service fails
+            S-->>B: Error
+            B-->>W: Error
+            W-->>U: Show retry message
+        end
+    end
