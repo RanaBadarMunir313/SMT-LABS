@@ -31,6 +31,3 @@ Illustrative summary: "Git tracks file changes and supports collaboration."
 
 ## Result
 The main scenario, input validation and service-failure paths were described.
-
-## Viva (easy Roman Urdu)
-Use scenario mein user aur system ke kaam step by step likhte hain. Main flow normal steps hain; alternative flow alag situation, jaise khali text.

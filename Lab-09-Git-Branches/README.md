@@ -1,5 +1,7 @@
 # Lab 09: Git and GitHub: Branching and Merging
 
+> Provisional practice exercise: the assigned tutorial title and content could not be retrieved. Confirm the topic with the teacher before final submission.
+
 ## Objective
 Create a feature branch, commit a change, merge it into main and push the result.
 
@@ -31,9 +33,6 @@ Capture your actual GitHub branch list and main branch file or commit graph afte
 
 ## Result
 Branch creation and a non-fast-forward merge were tested locally. The exact teacher tutorial is not verified.
-
-## Viva (easy Roman Urdu)
-Branch alag line of work hoti hai. Main original branch hai. Merge feature branch ke changes main mein mila deta hai.
 
 ## Teacher-supplied tutorial links (not accessible for verification)
 - https://www.youtube.com/watch?v=R0g0CKz-uiU

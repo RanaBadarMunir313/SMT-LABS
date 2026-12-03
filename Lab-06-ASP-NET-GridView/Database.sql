@@ -1,0 +1,15 @@
+IF DB_ID(N'SMTLab06') IS NULL
+    CREATE DATABASE SMTLab06;
+GO
+USE SMTLab06;
+GO
+IF OBJECT_ID(N'dbo.Students', N'U') IS NULL
+BEGIN
+    CREATE TABLE dbo.Students
+    (
+        StudentId INT IDENTITY(1,1) PRIMARY KEY,
+        Name NVARCHAR(100) NOT NULL,
+        Email NVARCHAR(150) NOT NULL
+    );
+END;
+GO

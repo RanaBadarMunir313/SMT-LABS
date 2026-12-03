@@ -1,5 +1,7 @@
 # Lab 10: Git and GitHub: Pull Request and Conflict Resolution
 
+> Provisional practice exercise: the assigned tutorial title and content could not be retrieved. Confirm the topic with the teacher before final submission.
+
 ## Objective
 Practice a pull request workflow and understand how merge conflicts are resolved.
 
@@ -24,7 +26,24 @@ git pull --ff-only origin main
 ```
 
 ## Part 2 - Merge conflicts
-A conflict can occur when two branches change the same line differently. When a merge reports a conflict, open the affected file, choose or combine the correct text, remove the conflict markers, then run:
+A conflict can occur when two branches change the same line differently. In the separate practice repository, after completing Labs 8-9 and Part 1, run:
+
+```bash
+git switch main
+git pull --ff-only origin main
+git switch -c conflict-demo
+printf 'DigestBot creates short summaries.\n' > project.txt
+git add project.txt
+git commit -m "Update description on feature branch"
+git switch main
+printf 'DigestBot summarizes text on the web.\n' > project.txt
+git add project.txt
+git commit -m "Update description on main"
+git merge conflict-demo
+git status
+```
+
+The last merge should report a conflict. Open project.txt and remove the conflict markers, leaving one combined line: "DigestBot summarizes text on the web into short summaries." Save the file, then run:
 
 ```bash
 git add project.txt
@@ -39,9 +58,6 @@ Capture the PR page with its merged status and, if you perform the conflict exer
 
 ## Result
 A conflicting local merge and its resolution were tested. The GitHub pull-request exercise and the teacher tutorial still require verification.
-
-## Viva (easy Roman Urdu)
-Pull request ka matlab apne branch ke changes ko main mein merge karne ki request. Conflict tab hota hai jab same line mein do alag changes hon; sahi text rakh kar add aur commit karte hain.
 
 ## Teacher-supplied tutorial links (not accessible for verification)
 - https://www.youtube.com/watch?v=_Or6UoNxG_Q

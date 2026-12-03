@@ -45,6 +45,3 @@ Editable Mermaid source: [sequence.mmd](sequence.mmd).
 
 ## Result
 A sequence diagram represents message order and both success and failure paths.
-
-## Viva (easy Roman Urdu)
-Sequence diagram mein time upar se neeche chalta hai. Arrow batata hai kis component ne doosre component ko kya message bheja. Alt different conditions dikhata hai.

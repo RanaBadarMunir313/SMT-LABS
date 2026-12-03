@@ -1,5 +1,7 @@
 # Lab 08: Git and GitHub: Add, Commit and Push
 
+> Provisional practice exercise: the assigned tutorial title and content could not be retrieved. Confirm the topic with the teacher before final submission.
+
 ## Objective
 Track a new file, record a commit, and push the commit to a remote repository.
 
@@ -27,13 +29,10 @@ If already inside the practice repository, skip the cd command. If its default b
 The new project.txt appears in the repository after a successful push. git status should show a clean working tree.
 
 ## Evidence
-See the repository's actual commit history for the lab upload. Capture your own terminal after practicing the Git commands.
+Capture your terminal after practicing the Git commands and check the commit in the separate practice repository. The lab-documentation upload itself is not evidence of this exercise.
 
 ## Result
 Staging, committing and pushing were tested against a local bare remote; uploading through the GitHub connector is a separate remote operation.
-
-## Viva (easy Roman Urdu)
-Add ka matlab file staging mein rakhna. Commit changes save karta hai local Git mein. Push un commits ko online GitHub par bhejta hai.
 
 ## Teacher-supplied tutorial links (not accessible for verification)
 - https://youtu.be/Mzmxhs-Ud7Q

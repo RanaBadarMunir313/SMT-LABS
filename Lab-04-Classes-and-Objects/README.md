@@ -54,6 +54,3 @@ Run instructions: `dotnet run` from this folder, or open the project in Visual S
 
 ## Result
 The example demonstrates class, object, constructor, private fields and a public method. Output shown is expected, not an executed C# result.
-
-## Viva (easy Roman Urdu)
-Class naqsha hota hai, object us naqshay se banne wali cheez. Constructor object bante hi data set karta hai. Display function data screen par dikhata hai.

@@ -34,6 +34,3 @@ Primary actor: User. Main use cases: enter text, generate summary, view summary.
 
 ## Result
 A proposed scope, five functional requirements, five non-functional requirements and the main use cases were documented.
-
-## Viva (easy Roman Urdu)
-Functional ka matlab system kya kaam karega. Non-functional ka matlab woh kaam kitni achi tarah karega. Scope batata hai project mein kya shamil hai aur kya nahi.

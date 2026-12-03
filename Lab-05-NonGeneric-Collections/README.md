@@ -70,6 +70,3 @@ Run: `dotnet run` in this folder.
 
 ## Result
 All five required collection types store instances of the same class. The shown output is expected; the C# runtime was not available for execution.
-
-## Viva (easy Roman Urdu)
-ArrayList index se, Hashtable key se, SortedList sorted key se data nikalti hai. Stack mein aakhri item pehle, Queue mein pehli item pehle nikalti hai.
