@@ -1,8 +1,7 @@
 # Teacher-supplied materials
 
-The project model is proposed and Labs 4-5 follow the written topics. Lab 6 is based on the supplied title and description (GridView, TemplateField and SQL Server). Labs 7-10 are based on the supplied tutorial summaries. The implementation is independent; tutorial playback and application runtime tests were not performed.
+Lab 6 is based on the supplied title and description (GridView, TemplateField and SQL Server). Labs 7-10 are based on the supplied tutorial summaries. The implementation is independent; tutorial playback and application runtime tests were not performed.
 
-- Project: https://digestbot-phi.vercel.app/
 - Lab 6: https://www.youtube.com/watch?v=pH7E-GM8HjE&list=PLuaUk5E7H3KbG8nO5JSf95m4lIyiSjzQo
 - Lab 7: https://youtu.be/QzvYAsYW8NQ
 - Lab 7: https://youtu.be/U8MzmoG9y0w
