@@ -1,0 +1,36 @@
+@baseUrl = http://localhost:5110
+@id = 1
+
+### Get all products
+GET {{baseUrl}}/api/products
+
+### Create a product
+POST {{baseUrl}}/api/products
+Content-Type: application/json
+
+{
+  "name": "Keyboard",
+  "price": 1500,
+  "description": "USB keyboard"
+}
+
+### Replace @id above with the ID returned by POST before these requests.
+
+### Get one product
+GET {{baseUrl}}/api/products/{{id}}
+
+### Update product
+PUT {{baseUrl}}/api/products/{{id}}
+Content-Type: application/json
+
+{
+  "name": "Keyboard",
+  "price": 1700,
+  "description": "USB keyboard"
+}
+
+### Delete product
+DELETE {{baseUrl}}/api/products/{{id}}
+
+### Verify deletion (expect 404)
+GET {{baseUrl}}/api/products/{{id}}

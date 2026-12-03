@@ -1,0 +1,16 @@
+IF DB_ID(N'SMTLab07') IS NULL
+    CREATE DATABASE [SMTLab07];
+GO
+USE [SMTLab07];
+GO
+IF OBJECT_ID(N'dbo.Books', N'U') IS NULL
+BEGIN
+    CREATE TABLE dbo.Books
+    (
+        Id INT IDENTITY(1,1) PRIMARY KEY,
+        Title NVARCHAR(150) NOT NULL,
+        Author NVARCHAR(100) NOT NULL,
+        Price DECIMAL(18,2) NOT NULL CHECK (Price > 0)
+    );
+END;
+GO

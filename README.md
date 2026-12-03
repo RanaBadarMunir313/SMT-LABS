@@ -20,17 +20,17 @@ SMT Lab Manual - Semester 5
 4. [Classes and Objects in C#](Lab-04-Classes-and-Objects/README.md)
 5. [Collections of Classes (Non-Generic)](Lab-05-NonGeneric-Collections/README.md)
 6. [ASP.NET GridView: Insert, Edit, Update and Delete](Lab-06-ASP-NET-GridView/README.md)
-7. [Git and GitHub: Setup and Clone](Lab-07-Git-Setup/README.md)
-8. [Git and GitHub: Add, Commit and Push](Lab-08-Git-Commits/README.md)
-9. [Git and GitHub: Branching and Merging](Lab-09-Git-Branches/README.md)
-10. [Git and GitHub: Pull Request and Conflict Resolution](Lab-10-Git-Pull-Requests/README.md)
+7. [Books Management System - Razor Pages CRUD](Lab-07-Razor-Pages-Books/README.md)
+8. [Product Management System - Razor Pages and Repository Pattern](Lab-08-Razor-Repository-Products/README.md)
+9. [Product Management System - ASP.NET Core MVC](Lab-09-MVC-Products/README.md)
+10. [REST API using ASP.NET Core, SQL Server and Swagger](Lab-10-REST-API/README.md)
 
 ## How to use
-- Labs 1-3: review the proposed DigestBot requirements, scenario and Mermaid sequence diagram.
+- Labs 1-3: review the proposed DigestBot requirements, scenario and sequence diagram.
 - Labs 4-5: open each C# console project separately in Visual Studio or run `dotnet run` inside its folder with the .NET 8 SDK.
-- Lab 6: use Visual Studio on Windows, ASP.NET Web Forms (.NET Framework 4.8), and SQL Server LocalDB. Follow the database and website setup steps in the lab.
-- Labs 7-10: practice the commands in a separate repository. The [local Git demonstration](git-practice/demo.sh) runs in isolated temporary repositories without contacting GitHub.
-- [Teacher links and verification notes](REFERENCES.md).
+- Lab 6: open the ASP.NET Web Forms website in Visual Studio on Windows with .NET Framework 4.8 and SQL Server LocalDB.
+- Labs 7-10: each is a separate ASP.NET Core project with its own database script and connection string. Run the SQL script first, open the project in Visual Studio or use `dotnet restore`, `dotnet build` and `dotnet run` in that lab's folder.
+- [Teacher tutorial links and reference projects](REFERENCES.md).
 
 ## Verification status
-Labs 1-3 describe a proposed DigestBot model; Labs 4-5 follow the written topics. Lab 6 matches the accessible tutorial title; its implementation is a simple independent example, not a verified reproduction of the video. Labs 7-10 remain provisional practice exercises because their video titles and content could not be retrieved. The C# examples have not been executed. The Git demo uses an isolated local remote; it is not evidence of performing the exercises on GitHub.
+Labs 1-3 describe a proposed DigestBot model; Labs 4-5 follow the written topics. Lab 6 matches the GridView CRUD topic and uses TemplateField and SQL Server. Labs 7-10 implement the topics described in the supplied video summaries, using independent examples. All code is prepared for local execution; compilation, database connection and browser/API tests have not been performed.

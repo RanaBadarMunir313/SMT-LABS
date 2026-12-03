@@ -51,4 +51,4 @@ The source implements the basic CRUD operations in an ASP.NET Web Forms GridView
 - [Teacher's video: Insert, Edit, Update, Delete Data in GridView Using Asp.Net C#](https://www.youtube.com/watch?v=pH7E-GM8HjE)
 - [Microsoft Learn: GridView insert, update and delete concepts](https://learn.microsoft.com/en-us/aspnet/web-forms/overview/data-access/editing-inserting-and-deleting-data/an-overview-of-inserting-updating-and-deleting-data-cs)
 
-The video title was verified; the full tutorial was not accessible. This is an independent implementation of the stated topic and has not been executed in a Web Forms runtime.
+The supplied video title and description specify GridView CRUD with TemplateField and MS SQL Server. The existing implementation uses TemplateField for editable columns and parameterized SQL commands. It is an independent example and has not been executed in a Web Forms runtime.

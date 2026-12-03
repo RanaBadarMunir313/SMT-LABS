@@ -1,6 +1,6 @@
 # Teacher-supplied materials
 
-The project model is proposed and Labs 4-5 follow the written topics. The Lab 6 video title is accessible: Insert, Edit, Update, Delete Data in GridView Using Asp.Net C#. Its playback and implementation could not be inspected; the lab is an independent example based on that title. The Lab 7-10 video titles and content could not be retrieved, so their exercises are provisional. The C# programs have not been executed.
+The project model is proposed and Labs 4-5 follow the written topics. Lab 6 is based on the supplied title and description (GridView, TemplateField and SQL Server). Labs 7-10 are based on the supplied tutorial summaries. The implementation is independent; tutorial playback and application runtime tests were not performed.
 
 - Project: https://digestbot-phi.vercel.app/
 - Lab 6: https://www.youtube.com/watch?v=pH7E-GM8HjE&list=PLuaUk5E7H3KbG8nO5JSf95m4lIyiSjzQo
@@ -15,3 +15,13 @@ The project model is proposed and Labs 4-5 follow the written topics. The Lab 6 
 
 ## Additional technical reference for Lab 6
 - [Microsoft Learn: Inserting, Updating, and Deleting Data with the SqlDataSource (C#)](https://learn.microsoft.com/en-us/aspnet/web-forms/overview/data-access/accessing-the-database-directly-from-an-aspnet-page/inserting-updating-and-deleting-data-with-the-sqldatasource-cs)
+
+## Teacher reference repositories (as supplied with the summaries)
+- Lab 7: https://github.com/MuhammadUmarHayat/BMS_CRUD_with_Razor_Pages_ASP_Core
+- Lab 9: https://github.com/MuhammadUmarHayat/PMS_MVC_Example_Lab9
+- Lab 10: https://github.com/MuhammadUmarHayat/PMS_REST_API
+
+## NuGet package references
+- https://www.nuget.org/packages/Microsoft.Data.SqlClient
+- https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.SqlServer
+- https://www.nuget.org/packages/Swashbuckle.AspNetCore/8.1.4

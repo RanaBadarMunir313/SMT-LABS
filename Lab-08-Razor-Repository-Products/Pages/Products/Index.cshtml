@@ -1,0 +1,22 @@
+@page
+@model Lab08.Pages.Products.IndexModel
+@{ ViewData["Title"] = "Products"; }
+<h1>Product Management System</h1>
+<a class="button" asp-page="Create">Add Product</a>
+<table>
+    <thead><tr><th>ID</th><th>Image</th><th>Name</th><th>Price</th><th>Actions</th></tr></thead>
+    <tbody>
+    @foreach (var product in Model.Products)
+    {
+        <tr>
+            <td>@product.Id</td>
+            <td>@if (product.ImagePath != null) { <img class="product" src="@product.ImagePath" alt="@product.Name" /> }</td>
+            <td>@product.Name</td><td>@product.Price.ToString("0.00")</td>
+            <td><a asp-page="Details" asp-route-id="@product.Id">Details</a> |
+                <a asp-page="Edit" asp-route-id="@product.Id">Edit</a> |
+                <a asp-page="Delete" asp-route-id="@product.Id">Delete</a></td>
+        </tr>
+    }
+    @if (Model.Products.Count == 0) { <tr><td colspan="5">No products yet.</td></tr> }
+    </tbody>
+</table>

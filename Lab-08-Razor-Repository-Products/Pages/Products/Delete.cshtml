@@ -1,0 +1,9 @@
+@page "{id:int}"
+@model Lab08.Pages.Products.DeleteModel
+@{ ViewData["Title"] = "Delete Product"; }
+<h1>Delete Product</h1>
+<p>Delete <strong>@Model.Product.Name</strong>?</p>
+<form method="post" asp-route-id="@Model.Product.Id">
+    <button type="submit">Confirm Delete</button>
+    <a asp-page="Index">Cancel</a>
+</form>

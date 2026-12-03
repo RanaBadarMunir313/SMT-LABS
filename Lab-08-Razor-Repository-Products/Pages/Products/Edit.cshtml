@@ -1,0 +1,22 @@
+@page "{id:int}"
+@model Lab08.Pages.Products.EditModel
+@{ ViewData["Title"] = "Edit Product"; }
+<h1>Edit Product</h1>
+<form method="post" enctype="multipart/form-data" asp-route-id="@Model.Product.Id">
+    <div asp-validation-summary="All"></div>
+    <label asp-for="Product.Name">Name</label>
+    <input asp-for="Product.Name" />
+    <span asp-validation-for="Product.Name"></span>
+    <label asp-for="Product.Price">Price</label>
+    <input asp-for="Product.Price" type="number" step="0.01" />
+    <span asp-validation-for="Product.Price"></span>
+    <label asp-for="Product.Description">Description</label>
+    <textarea asp-for="Product.Description"></textarea>
+    <span asp-validation-for="Product.Description"></span>
+    @if (Model.Product.ImagePath != null) { <p><img class="product" src="@Model.Product.ImagePath" alt="Current product image" /></p> }
+    <p>Leave the image field empty to keep the existing image.</p>
+    <label asp-for="Image">Image (optional, JPG or PNG, up to 2 MB)</label>
+    <input asp-for="Image" type="file" accept=".jpg,.jpeg,.png" />
+    <span asp-validation-for="Image"></span>
+    <div class="actions"><button type="submit">Save</button><a asp-page="Index">Cancel</a></div>
+</form>
